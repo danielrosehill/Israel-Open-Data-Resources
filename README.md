@@ -67,6 +67,8 @@ Point-in-time imports of the [data.gov.il](https://data.gov.il) CKAN catalogue w
 | [UP360 MCP](https://github.com/eliko86/up360mcp) | UP360 MCP server | ![](https://img.shields.io/github/stars/eliko86/up360mcp?style=social) |
 | [DataCity CKAN DGP](https://github.com/hasadna/datacity-ckan-dgp) | Automation loading Israeli municipal datasets into DataCity CKAN | ![](https://img.shields.io/github/stars/hasadna/datacity-ckan-dgp?style=social) |
 | [GovScraper (Letz HaMimshal)](https://github.com/zomer-g/letz-hamimshal-extension) | Browser extension bulk-downloading open datasets from gov.il | ![](https://img.shields.io/github/stars/zomer-g/letz-hamimshal-extension?style=social) |
+| [Israel Gov Tenders API](https://apify.com/nathanmyers/israel-gov-tenders-api) | Extracts structured Israeli government tenders and sole-source exemption notices (הודעות פטור) from mr.gov.il. Remote MCP: `https://mcp.apify.com/?tools=nathanmyers/israel-gov-tenders-api` | — |
+| [Israel Companies KYB API](https://apify.com/nathanmyers/israel-companies-kyb-api) | Queries Israeli Corporations Authority (רשם החברות) via data.gov.il for live KYB, חברה מפרה, and liquidation status. Remote MCP: `https://mcp.apify.com/?tools=nathanmyers/israel-companies-kyb-api` | — |
 
 ## Statistics (CBS)
 
